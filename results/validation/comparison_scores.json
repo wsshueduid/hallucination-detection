@@ -1,0 +1,87 @@
+{
+  "TokenPosition": {
+    "mean_abs": 0.0,
+    "max_abs": 0.0,
+    "largest_row_id": null
+  },
+  "SVAR": {
+    "mean_abs": 0.0,
+    "max_abs": 0.0,
+    "largest_row_id": null
+  },
+  "PAS": {
+    "mean_abs": 0.0,
+    "max_abs": 0.0,
+    "largest_row_id": null
+  },
+  "T-VHD": {
+    "mean_abs": 0.0,
+    "max_abs": 0.0,
+    "largest_row_id": null
+  },
+  "VIB-Probe__42": {
+    "mean_abs": 0.0,
+    "max_abs": 0.0,
+    "largest_row_id": null
+  },
+  "VIB-Probe__1042": {
+    "mean_abs": 0.0,
+    "max_abs": 0.0,
+    "largest_row_id": null
+  },
+  "VIB-Probe__2042": {
+    "mean_abs": 0.0,
+    "max_abs": 0.0,
+    "largest_row_id": null
+  },
+  "HaloProbe__42": {
+    "mean_abs": 0.0,
+    "max_abs": 0.0,
+    "largest_row_id": null
+  },
+  "HaloProbe__1042": {
+    "mean_abs": 0.0,
+    "max_abs": 0.0,
+    "largest_row_id": null
+  },
+  "HaloProbe__2042": {
+    "mean_abs": 0.0,
+    "max_abs": 0.0,
+    "largest_row_id": null
+  },
+  "IC": {
+    "mean_abs": 0.0,
+    "max_abs": 0.0,
+    "largest_row_id": null
+  },
+  "GLSim": {
+    "mean_abs": 0.0,
+    "max_abs": 0.0,
+    "largest_row_id": null
+  },
+  "VisER": {
+    "mean_abs": 0.0,
+    "max_abs": 0.0,
+    "largest_row_id": null
+  },
+  "JAMES": {
+    "mean_abs": 0.0,
+    "max_abs": 0.0,
+    "largest_row_id": null
+  },
+  "ONP__42": {
+    "mean_abs": 0.0,
+    "max_abs": 0.0,
+    "largest_row_id": null
+  },
+  "ONP__1042": {
+    "mean_abs": 0.0,
+    "max_abs": 0.0,
+    "largest_row_id": null
+  },
+  "ONP__2042": {
+    "mean_abs": 0.0,
+    "max_abs": 0.0,
+    "largest_row_id": null
+  }
+}

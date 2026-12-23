@@ -1,0 +1,17 @@
+{
+  "layer": 16,
+  "pooling": "mean_over_complete_name_after_reading_each_token",
+  "input_dim": 4096,
+  "svd_fit_rank": 256,
+  "svd_seed": 0,
+  "pca_rank": 128,
+  "zero_slots": 4,
+  "hidden_dim": 32,
+  "dropout": 0.2,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "weight_decay": 0.001,
+  "epochs": 10,
+  "batch_size": 128,
+  "default_seeds": [42, 1042, 2042]
+}

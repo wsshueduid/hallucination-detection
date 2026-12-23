@@ -1,0 +1,71 @@
+{
+  "mode": "fit",
+  "methods": [
+    "TokenPosition",
+    "SVAR",
+    "PAS",
+    "T-VHD",
+    "VIB-Probe",
+    "HaloProbe",
+    "IC",
+    "GLSim",
+    "VisER",
+    "JAMES",
+    "ONP"
+  ],
+  "seeds": [
+    42,
+    1042,
+    2042
+  ],
+  "bootstrap": 2000,
+  "identity": "f902511bb58ac9b2a7c4b25c9f4d0a167be7c28cba7744adeedac26b51a47bea",
+  "mentions_sha256": "536c7c5794e684b73ca6e4805428e3c7edb8d78ccc52ac951176bfe81a6ca125",
+  "captions_sha256": "1817c51bf09529528e45d6abeaa73035cf0a43f474bcb76921aeb443fba3ad0d",
+  "environment": {
+    "python": "3.11.15",
+    "system": "Linux",
+    "machine": "x86_64",
+    "device": "cuda",
+    "packages": {
+      "numpy": "1.26.4",
+      "pandas": "3.0.2",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "torch": "2.8.0+cu128",
+      "torchvision": "0.23.0+cu128",
+      "transformers": "4.57.1",
+      "tokenizers": "0.22.2",
+      "safetensors": "0.7.0",
+      "nltk": "3.8.1",
+      "Pillow": "12.3.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "gpu": "NVIDIA L40S",
+    "cuda": "12.8",
+    "cudnn": 91002,
+    "capability": [
+      8,
+      9
+    ],
+    "tf32": false
+  },
+  "cache": {
+    "glsim": "1aa6398ef880f9f343e2085ad9eff24ce598edbc20fc1df131a40a129ab3850e",
+    "halo": "11897653bbfd89c351c1658de33463e6856b459ed9dc74004bf877d25bf0a09d",
+    "ic": "2eb27743deed8ee685862a24153c1d97c9e5b32836db307423faa9669b43dd0d",
+    "james_hidden": "662f9fc39c658c774be62968e4d037901ef140e5abf2bf4ca2994f74fc313000",
+    "james_lens": "66e7305ade9833918cfaf04000c63b236ef81ad6fe4bd3fe549244fd980c60dc",
+    "onp": "efc90088491e404d0cfa0140eec59abcf5faafee833f4108f2adacaf5a213063",
+    "pas": "cc828bd7ce50e2f69d066a54c97910f1d2e6b9a826e15faa2dae22c74932d219",
+    "svar": "21cc74cdb28829bbe31e6b307b720cd95ed3b325a77876e4c52bff86e916f86d",
+    "tvhd": "c4908f220322ab85ae9ce6b4f16296f2792067def05fd1899fa9e26a0b094401",
+    "vib": "3419e608073ee01d4ef85ec4be79d768e296cee448b7cd1aec4fe5504c241e03",
+    "viser": "c7903f1817f12a03d20f69525707555c8642e0e8c33a1f98b1c1493549f6a626"
+  },
+  "outputs": {
+    "metrics.csv": "8411c3605266dbd2e06846b75d5fb929f3d4090505f84cb71b856eb1ef92344a",
+    "scores.csv": "d4867f9346c768d59814d4d4c1e3b2664b18173cfa6809e0f9767cc7bc437d7e",
+    "per_seed.csv": "138f2f056bbf699fd2094096890685ada5aa510a8bdfd39aec34520187204719"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "group_by": "category",
+  "positive": "hallucinated",
+  "fit_split": "train",
+  "smoothing": 0,
+  "unseen_category": "overall_training_hallucination_rate"
+}

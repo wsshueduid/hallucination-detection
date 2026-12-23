@@ -1,0 +1,26 @@
+# Local resources and machine state
+/data/
+/weights/
+/checkpoints/
+/cache/
+/outputs/
+.env
+.env.*
+.venv*/
+*.egg-info/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+*.log
+*.tmp
+*.part
+*.safetensors
+*.pt
+*.pth
+*.zip
+*.tar.gz
+.idea/
+.vscode/

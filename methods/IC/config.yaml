@@ -1,0 +1,7 @@
+{
+  "states": 33,
+  "patches": 576,
+  "top_tokens": 50,
+  "keep_ties": true,
+  "candidate": "lexical_without_bos"
+}

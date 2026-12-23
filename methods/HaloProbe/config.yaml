@@ -1,0 +1,14 @@
+{
+  "attention_dim": 4096,
+  "top_patches": 20,
+  "top_logits": 100,
+  "input_dim": 4102,
+  "bin_width": 20,
+  "hidden_dim": 128,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "weight_decay": 0.001,
+  "epochs": 10,
+  "batch_size": 128,
+  "default_seeds": [42, 1042, 2042]
+}

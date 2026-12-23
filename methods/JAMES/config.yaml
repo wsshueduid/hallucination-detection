@@ -1,0 +1,44 @@
+{
+  "base_model": "llava-hf/llava-1.5-7b-hf",
+  "james_code": "a098e5fcea2bc30743f778c2ee3a9ac0f447c0f1",
+  "weights_repo": "aimagelab/JAMES-LLaVA-1.5-7b",
+  "weights_revision": "a84406d55e49c698bcd9558fdcc6d7ab433db7b0",
+  "weights_sha256": {
+    "jlist.safetensors": "b417f915b550a1bc1d1bbe81e5445ddfc81717360838ef1003a87c6401483734",
+    "jlist_config.json": "0268e782dfa6c7397c5f8fbe485e031ca8d2505922c8c0df2c98718fdeef65dd",
+    "james.safetensors": "5543dbc321d887c767a1efff59de3cfc9bd7bb5b87ffd99d9167c00c0da1597c",
+    "james_config.json": "9a66524030c8749374a9eb5ce93c55dfc0546b647afd14d9b80de15037844510",
+    "vocab_maps.json": "846cf6f609e41d618ea42c5d8eb2d00ebefa588d8a3b02821be53c52a571f5f8"
+  },
+  "upstream_sha256": {
+    "data/coco_protocol.json": "32c8847e9277f29fd0ec9d6f790d21f46def9769ba26ffd2a7576430a0ab3c27",
+    "pipeline.py": "dc71ad099a94e750acccf53a50068d5490bda3b0e520c31aa6acc9b154d166ad",
+    "vlm.py": "edd53ee8696f28a289d039b21a5a40d943d58e4e3289378eb522b6a953214841",
+    "jlist.py": "6f00eb3e94bea21aaf27388f0787d5ffdf4fac857cb31a7927949c63dfe9f725",
+    "features.py": "f04b8d9de9e0fac4c321b01cd1252625610978cbd757913cfb705ec782572ac1",
+    "detector.py": "2b142602513908548538818330f952a1b25242e666491db270969dedc9cd2669",
+    "chair.py": "de19e2cdda71c18b31abda509c76a70be48b810105c04ada971603f71c7761e9",
+    "data/chair_synonyms.txt": "5c48c8d0cdde7814d502c814612e8cf38d1f53eb54630fb56e278dab420d21cd"
+  },
+  "jlist_image_ids": [
+    139, 632, 776, 802, 885, 1000, 1268, 1296, 1353, 1425,
+    1490, 1503, 1532, 1584, 1675, 1761, 1818, 1993, 2149, 2153,
+    2157, 2261, 2299, 2431, 2473, 2532, 2592, 2685, 2923, 3156,
+    3255, 3501, 3553, 3661, 3845, 3934, 4134, 4395, 5001, 5037,
+    5060, 5477, 5503, 5529, 5586, 5600, 5992, 6012, 6040, 6460,
+    6471, 6614, 6723, 6771, 6894, 6954, 7088, 7108, 7281, 7386,
+    7784, 7795, 7816, 7818, 7888, 7991, 8021, 8211, 8277, 8532,
+    8629, 8690, 8844, 8899, 9400, 9448, 9483, 9590, 9769, 9772,
+    9891, 9914, 10092, 10363, 10583, 10707, 10764, 10977, 10995, 11051,
+    11122, 11149, 11197, 11615, 11699, 11760, 11813, 12120, 12280, 12667
+  ],
+  "hidden_layer": 14,
+  "hidden_width": 4096,
+  "lens_width": 162,
+  "pca_dim": 93,
+  "pca_random_state": 0,
+  "folds": 5,
+  "C_grid": [0.003, 0.01, 0.03, 0.1, 0.3, 1.0],
+  "max_iter": 10000,
+  "blas_threads": 3
+}

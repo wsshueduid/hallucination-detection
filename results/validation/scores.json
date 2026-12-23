@@ -1,0 +1,52 @@
+{
+  "mode": "scores",
+  "methods": [
+    "TokenPosition",
+    "ObjectCategory",
+    "SVAR",
+    "PAS",
+    "T-VHD",
+    "VIB-Probe",
+    "HaloProbe",
+    "IC",
+    "GLSim",
+    "VisER",
+    "JAMES",
+    "ONP"
+  ],
+  "seeds": [
+    42,
+    1042,
+    2042
+  ],
+  "bootstrap": 2000,
+  "identity": "f902511bb58ac9b2a7c4b25c9f4d0a167be7c28cba7744adeedac26b51a47bea",
+  "mentions_sha256": "536c7c5794e684b73ca6e4805428e3c7edb8d78ccc52ac951176bfe81a6ca125",
+  "captions_sha256": "1817c51bf09529528e45d6abeaa73035cf0a43f474bcb76921aeb443fba3ad0d",
+  "environment": {
+    "python": "3.11.15",
+    "system": "Linux",
+    "machine": "x86_64",
+    "device": "cpu",
+    "packages": {
+      "numpy": "1.26.4",
+      "pandas": "3.0.2",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "torch": "2.8.0+cu128",
+      "torchvision": "0.23.0+cu128",
+      "transformers": "4.57.1",
+      "tokenizers": "0.22.2",
+      "safetensors": "0.7.0",
+      "nltk": "3.8.1",
+      "Pillow": "12.3.0",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "outputs": {
+    "metrics.csv": "c2eb2ddf80539626b8efd64b199152b6da40ff655bb585b0d89f89a5ca726e9a",
+    "scores.csv": "83196e39c7fd7e684cb95b7f71af32addb4f08b5658a9bf203c857517ec3f2f6",
+    "per_seed.csv": "965efd9256d79d65155e4691be2073f5b42df626f34a9c9739f56aeddb9b6bc3",
+    "categories.csv": "a8d848ca69f825cf5a73595df0f79ca0017f431e7a661a15767e691ff574e4dc"
+  }
+}

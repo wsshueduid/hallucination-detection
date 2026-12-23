@@ -1,0 +1,23 @@
+{
+  "datasets/COCO/chair_synonyms.txt": "20680a1c6cb99c45eac9d769dcb1ed9a94ed2bb9cd9760359d2cbd07b85680d6",
+  "datasets/COCO/reference/captions.json.gz": "1817c51bf09529528e45d6abeaa73035cf0a43f474bcb76921aeb443fba3ad0d",
+  "datasets/COCO/reference/mentions.csv": "536c7c5794e684b73ca6e4805428e3c7edb8d78ccc52ac951176bfe81a6ca125",
+  "datasets/COCO/reference/prompt.json": "292a2f0edb10ed48b44042d49bee3213749780c1d4481013a7d8bb8ce7efa801",
+  "datasets/COCO/splits/excluded.json": "f83dfb6a082c84734423b3ed0dc00074ded91a86ef57f45fd4820447777e424e",
+  "datasets/COCO/splits/images.csv": "4482ee2b070b000588f69a3159396f23a67fb81d9a79a15da22a54498a310f97",
+  "datasets/COCO/splits/test.json": "7b51128d8007442633378ee14bed3909ba0baafb04c61b6ae4bc0aa1911d5222",
+  "datasets/COCO/splits/train.json": "26dd9c1b87a284fb2693841aeea16610dbd6effaf0827e23e20366144f6fc45c",
+  "methods/JAMES/config.yaml": "0446000e6fc2b1b06d19a19fcb03e3051eb76590c3e1dc407b162c74d9cfc83a",
+  "methods/ONP/reference/example.npz": "f6aa2935c82b209b578c8c556cad527c9d0716f4fbe1bc9d00b829669eabcdfe",
+  "methods/ONP/reference/manifest.json": "c9401434dac1fd7e3a0aeeb0213c039aa3767278a48f1541fced0d4deffcd981",
+  "methods/ONP/reference/pca.npz": "fe9dc38e6d5553372a4354c880d7e9fa8177ea66fc4c1239d41ae614adf5bc94",
+  "methods/ONP/reference/seed1042.npz": "c6efda60cac23e5e0faae6e0df93cd8e268860e0530287996977f31c0db43284",
+  "methods/ONP/reference/seed2042.npz": "c56ee6d52b38a444cec7f3ba5a34605e2cfe7dd35ca40ea94ec4d774abf5053b",
+  "methods/ONP/reference/seed42.npz": "c47e638e9efaa908e31570c61166a74e3c4f5d09cc34380330a58c221362c0f1",
+  "methods/ObjectCategory/reference/manifest.json": "e3e2927653a653541713469c7826223815991cb4d937dc9f531f99ed2799e617",
+  "methods/ObjectCategory/reference/rates.json": "e58e62c10f664b45cc9dbd81149b635de85d4108cbfc1e6d39760f69709b148c",
+  "reproducibility/reference/model_files.json": "3377cafaa0916fe3e2d6c7cef7d0721cc363dc83279f551bea1daec30856cf73",
+  "reproducibility/reference/scores.csv.gz": "926fff8257942f95abdfbc025536ed503fe39f367a96ae48d97d8c70516d24f6",
+  "reproducibility/reference/signals.npz": "bad04f6de7c1dc9025195b70262d0244a1ff0c145cbe4727e26df96b78d962ff",
+  "results/reference.csv": "0ada6d51c4aae58dd20f4dd9a7501fccd317c6e62c5e4c610b881eb6dc62d5e4"
+}

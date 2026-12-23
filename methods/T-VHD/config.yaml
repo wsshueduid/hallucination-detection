@@ -1,0 +1,5 @@
+{
+  "top_heads": 4,
+  "layer_count": 32,
+  "head_width": 128
+}

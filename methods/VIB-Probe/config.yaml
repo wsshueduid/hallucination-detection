@@ -1,0 +1,15 @@
+{
+  "input_dim": 131072,
+  "input_storage": "float16",
+  "probe_dtype": "float32",
+  "encoder": [1024, 512, 256],
+  "residual_blocks": 2,
+  "latent_dim": 256,
+  "beta_max": 0.0003,
+  "optimizer": "AdamW",
+  "lr": 0.00002,
+  "weight_decay": 0.01,
+  "epochs": 10,
+  "batch_size": 128,
+  "default_seeds": [42, 1042, 2042]
+}

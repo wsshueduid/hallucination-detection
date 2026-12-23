@@ -1,0 +1,15 @@
+{
+  "model": "llava-1.5-7b",
+  "dataset": "coco",
+  "method": "all",
+  "mode": "scores",
+  "device": "cpu",
+  "seeds": [
+    42,
+    1042,
+    2042
+  ],
+  "bootstrap": 2000,
+  "cache": "cache",
+  "output": "outputs"
+}

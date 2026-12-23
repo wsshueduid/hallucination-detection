@@ -1,0 +1,8 @@
+{
+  "train": 8496,
+  "train_categories": 79,
+  "model": "LLaVA-1.5-7B",
+  "artifacts": {
+    "rates.json": "e58e62c10f664b45cc9dbd81149b635de85d4108cbfc1e6d39760f69709b148c"
+  }
+}

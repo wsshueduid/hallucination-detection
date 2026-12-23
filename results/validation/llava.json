@@ -1,0 +1,60 @@
+{
+  "reference_head_cpu": {
+    "max_abs": 4.76837158203125e-07,
+    "mean_abs": 1.5894571940104166e-07,
+    "exact": false
+  },
+  "onp_risk": {
+    "max_abs": 0.01693713665008545,
+    "mean_abs": 0.006054851743910048,
+    "exact": false
+  },
+  "onp": {
+    "max_abs": 0.025390625,
+    "mean_abs": 0.0009711871449600284,
+    "exact": false,
+    "min_cosine": 0.9999500909378742
+  },
+  "vib": {
+    "max_abs": 0.0725555419921875,
+    "mean_abs": 0.0002248279448338053,
+    "exact": false,
+    "min_cosine": 0.9999375183346995
+  },
+  "tvhd": {
+    "max_abs": 0.4929199219999987,
+    "mean_abs": 0.13593387606250218,
+    "exact": false
+  },
+  "ic": {
+    "max_abs": 0.09908732771900003,
+    "mean_abs": 0.00895729067283748,
+    "exact": false
+  },
+  "glsim": {
+    "max_abs": 0.010864257812999989,
+    "mean_abs": 0.0007333755493374998,
+    "exact": false
+  },
+  "viser": {
+    "max_abs": 0.09492278099000018,
+    "mean_abs": 0.006285116454884374,
+    "exact": false
+  },
+  "pas": {
+    "max_abs": 0.00032341480255132504,
+    "mean_abs": 9.060837328436593e-05,
+    "exact": false
+  },
+  "svar": {
+    "max_abs": 0.02086830139160112,
+    "mean_abs": 0.007960789836943108,
+    "exact": false
+  },
+  "halo": {
+    "max_abs": 0.2903960943222046,
+    "mean_abs": 0.01520089415978314,
+    "exact": false,
+    "min_cosine": 0.9995763637606594
+  }
+}

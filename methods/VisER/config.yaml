@@ -1,0 +1,9 @@
+{
+  "calibration_seed": 0,
+  "calibration_images": 100,
+  "indices": [
+    31,
+    32
+  ],
+  "top_prefix": 10
+}
